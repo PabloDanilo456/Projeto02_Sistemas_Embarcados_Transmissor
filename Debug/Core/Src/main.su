@@ -1,0 +1,7 @@
+../Core/Src/main.c:20:6:escreve_binario	16	static
+../Core/Src/main.c:33:5:main	24	static
+../Core/Src/main.c:94:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:123:13:MX_USART2_UART_Init	16	static
+../Core/Src/main.c:139:5:__io_putchar	16	static
+../Core/Src/main.c:146:6:SystemClock_Config	88	static
+../Core/Src/main.c:176:6:Error_Handler	4	static,ignoring_inline_asm
